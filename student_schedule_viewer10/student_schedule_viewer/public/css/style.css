@@ -1,0 +1,401 @@
+/* General Styles - Modern and Clean */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Authentication Container - Modern Card Design */
+.auth-container {
+    max-width: 420px;
+    margin: 60px auto;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.auth-container h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #2c3e50;
+    font-weight: 600;
+    font-size: 28px;
+}
+
+.auth-container input,
+.auth-container select {
+    width: 100%;
+    padding: 15px 20px;
+    margin: 10px 0;
+    border: 2px solid #e1e8ed;
+    border-radius: 12px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    background: rgba(255, 255, 255, 0.8);
+}
+
+.auth-container input:focus,
+.auth-container select:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+    transform: translateY(-2px);
+}
+
+.auth-container button {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(135deg, #3498db, #2980b9);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 15px;
+}
+
+.auth-container button:hover {
+    background: linear-gradient(135deg, #2980b9, #1f5f8b);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(52, 152, 219, 0.4);
+}
+
+.error {
+    color: #e74c3c;
+    background: rgba(231, 76, 60, 0.1);
+    padding: 10px;
+    border-radius: 8px;
+    margin-top: 10px;
+    font-size: 14px;
+    border-left: 4px solid #e74c3c;
+}
+
+/* Dashboard Container - Modern Card Layout */
+.dashboard-container, .dashboard {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 24px;
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.dashboard-container h2, .dashboard h2 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+    font-size: 32px;
+    font-weight: 700;
+    background: linear-gradient(135deg, #3498db, #9b59b6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.dashboard-container p, .dashboard p {
+    font-size: 18px;
+    margin-bottom: 40px;
+    color: #7f8c8d;
+    font-weight: 400;
+}
+
+/* Dashboard Menu - Modern Grid Cards */
+.dashboard ul, .dashboard-container ul {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.dashboard li, .dashboard-container li {
+    transition: transform 0.3s ease;
+}
+
+/* Modern Card-style Menu Links */
+.dashboard a, .dashboard-container a {
+    display: block;
+    padding: 25px 20px;
+    text-align: center;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 16px;
+    color: white;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.dashboard a::before, .dashboard-container a::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+    transition: left 0.5s;
+}
+
+.dashboard a:hover::before, .dashboard-container a:hover::before {
+    left: 100%;
+}
+
+/* Individual Menu Colors - Modern Gradients */
+.dashboard a.view-timetable, .dashboard-container a.view-timetable {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.dashboard a.view-timetable:hover, .dashboard-container a.view-timetable:hover {
+    background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(102, 126, 234, 0.4);
+}
+
+.dashboard a.filter-courses, .dashboard-container a.filter-courses {
+    background: linear-gradient(135deg, #ffeaa7 0%, #fdcb6e 100%);
+    color: #2d3436;
+}
+
+.dashboard a.filter-courses:hover, .dashboard-container a.filter-courses:hover {
+    background: linear-gradient(135deg, #fdcb6e 0%, #e17055 100%);
+    color: white;
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(253, 203, 110, 0.4);
+}
+
+.dashboard a.change-password, .dashboard-container a.change-password {
+    background: linear-gradient(135deg, #00b894 0%, #00cec9 100%);
+}
+
+.dashboard a.change-password:hover, .dashboard-container a.change-password:hover {
+    background: linear-gradient(135deg, #00cec9 0%, #74b9ff 100%);
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 184, 148, 0.4);
+}
+
+.dashboard a.logout, .dashboard-container a.logout {
+    background: linear-gradient(135deg, #fd79a8 0%, #e84393 100%);
+}
+
+.dashboard a.logout:hover, .dashboard-container a.logout:hover {
+    background: linear-gradient(135deg, #e84393 0%, #d63031 100%);
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(232, 67, 147, 0.4);
+}
+
+.dashboard a.profile, .dashboard-container a.profile {
+    background: linear-gradient(135deg, #74b9ff 0%, #0984e3 100%);
+}
+
+.dashboard a.profile:hover, .dashboard-container a.profile:hover {
+    background: linear-gradient(135deg, #0984e3 0%, #6c5ce7 100%);
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(116, 185, 255, 0.4);
+}
+
+/* Toggle Buttons - Modern Style */
+.btn-toggle {
+    display: inline-block;
+    padding: 12px 24px;
+    margin: 10px;
+    background: linear-gradient(135deg, #a29bfe 0%, #6c5ce7 100%);
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.btn-toggle:hover {
+    background: linear-gradient(135deg, #6c5ce7 0%, #a29bfe 100%);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(108, 92, 231, 0.4);
+}
+
+/* Today's Schedule - Modern Card */
+.today-schedule {
+    background: linear-gradient(135deg, #dfe6e9 0%, #b2bec3 100%);
+    border-radius: 16px;
+    padding: 25px;
+    margin: 30px 0;
+    border-left: 5px solid #6c5ce7;
+}
+
+.today-schedule h3 {
+    color: #2d3436;
+    margin-bottom: 20px;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.schedule-item {
+    background: white;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border-left: 4px solid #00b894;
+}
+
+/* Timetable Grid - Modern Layout */
+.timetable-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.course-container {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    border-top: 4px solid #6c5ce7;
+}
+
+.course-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+}
+
+.course-container h3 {
+    color: #2d3436;
+    margin-bottom: 15px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.course-container h4 {
+    color: #636e72;
+    margin-bottom: 15px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.course-description {
+    font-size: 14px;
+    margin-bottom: 20px;
+    color: #636e72;
+    line-height: 1.5;
+}
+
+.schedule-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.schedule-box {
+    background: linear-gradient(135deg, #6c5ce7 0%, #a29bfe 100%);
+    color: white;
+    padding: 15px;
+    border-radius: 12px;
+    min-width: 140px;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(108, 92, 231, 0.3);
+}
+
+.schedule-box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(108, 92, 231, 0.4);
+}
+
+.schedule-box strong {
+    font-size: 15px;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* Button Styles - Modern Design */
+.btn.btn-primary {
+    display: inline-block;
+    background: linear-gradient(135deg, #6c5ce7 0%, #a29bfe 100%);
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    margin: 20px 0;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.btn.btn-primary:hover {
+    background: linear-gradient(135deg, #a29bfe 0%, #6c5ce7 100%);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(108, 92, 231, 0.4);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .dashboard-container, .dashboard {
+        margin: 20px;
+        padding: 25px;
+    }
+    
+    .dashboard ul, .dashboard-container ul {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .timetable-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .course-container {
+        padding: 20px;
+    }
+    
+    .auth-container {
+        margin: 30px 20px;
+        padding: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .dashboard-container h2, .dashboard h2 {
+        font-size: 24px;
+    }
+    
+    .dashboard-container p, .dashboard p {
+        font-size: 16px;
+    }
+    
+    .schedule-container {
+        flex-direction: column;
+    }
+    
+    .schedule-box {
+        min-width: 100%;
+    }
+}
